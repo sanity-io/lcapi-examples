@@ -1,4 +1,4 @@
-import {sanityFetch} from '$lib/sanity/fetch'
+import {sanityFetch} from '#lib/sanity/fetch.js'
 import {defineQuery} from 'groq'
 import type {LayoutServerLoad} from './$types'
 
